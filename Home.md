@@ -14,7 +14,7 @@ const viewer = game.modules.get("moral-code")?.api?.MoralCodeViewer;
 new viewer(actor).render(true);
 ```
 
-### The Summary
+#### The Summary
 
 The module also provides a handy function that assembles a given actor's moral code into text form, alternatively posting it directly to chat!
 
