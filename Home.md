@@ -47,7 +47,7 @@ Sheet registration data:
 | system     | string              | The system that this sheet is used in                                                                    |
 | sheetClass | string              | The sheet class to look for                                                                              |
 | target     | string              | The selector used to select the element that will be replaced by the moral code button                   |
-| classes    | string[] (optional) | The class(es) to apply to the button to make it look good. Defaults to `["moral-code"]`                  |
+| classes    | string[] (optional) | The class(es) to apply to the button to make it look good. Defaults to `["btn-moral-code"]`              |
 | insert     | boolean (optional)  | If `true`, the Moral Code button will be inserted as a standalone button instead of replacing an element |
 | prepend    | boolean (optional)  | If `true` the Moral Code button will be prepended to the target on insert, otherwise it is appended      |
 
