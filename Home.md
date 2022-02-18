@@ -1,5 +1,33 @@
 ## The API
 
+### Looking at the Moral Code
+
+`Moral Code` offers two ways to visualize an Actor's moral code
+
+#### The Moral Code viewer
+
+The Moral Code viewer is a `FormApplication` that has been deposited in the API. See the example below;
+
+```js
+const actor = game.actors.getName("MyCoolActor");
+const viewer = game.modules.get("moral-code")?.api?.MoralCodeViewer;
+new viewer(actor).render(true);
+```
+
+### The Summary
+
+The module also provides a handy function that assembles a given actor's moral code into text form, alternatively posting it directly to chat!
+
+```js
+const actor = game.actors.getName("MyCoolActor");
+
+//returns the constructed string
+game.modules.get("moral-code")?.api?.getMoralCodeSummary(actor);
+
+// posts the string directly to chat and returns a promise
+await game.modules.get("moral-code")?.api?.getMoralCodeSummary(actor, true);
+```
+
 ### Hooks
 
 Moral Code fires the `moralCodeReady` which provides 2 functions
