@@ -11,7 +11,7 @@ Moral Code fires the `moralCodeReady` which provides 2 functions
 
 ### Registering a Theme
 
-Registering a theme can either be done in the `moralCodeRead` hook or any time _after_ Foundry's `setup` hook is finished
+Registering a theme can either be done in the `moralCodeReady` hook or any time _after_ Foundry's `setup` hook is finished
 
 Example:
  ```js
@@ -38,7 +38,7 @@ Any themes registered that way can then be selected in the Module Settings with 
 
 ### Registering a Sheet
 
-Registering a theme can either be done in the `moralCodeRead` hook or any time _after_ Foundry's `setup` hook is finished
+Registering a theme can either be done in the `moralCodeReady` hook or any time _after_ Foundry's `setup` hook is finished
 
 Sheet registration data:
 
