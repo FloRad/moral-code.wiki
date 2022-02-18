@@ -1,5 +1,3 @@
-# Wiki
-
 ## The API
 
 ### Hooks
